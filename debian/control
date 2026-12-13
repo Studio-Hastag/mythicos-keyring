@@ -1,0 +1,13 @@
+Source: mythicos-keyring
+Section: misc
+Priority: optional
+Maintainer: MythicOS <contact@hastag.fr>
+Standards-Version: 3.7.3
+
+Package: mythicos-keyring
+Priority: important
+Architecture: all
+Depends: gnupg (>= 1.0.6-4)
+Description: GnuPG key of the MythicOS repository
+ The MythicOS repository digitally signs its Release files. This package
+ contains the repository keys used for that.
